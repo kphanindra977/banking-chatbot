@@ -1,0 +1,9 @@
+{
+  "name": "banking-chatbot",
+  "version": "1.0.0",
+  "description": "A simple banking helper chatbot web app.",
+  "main": "index.html",
+  "scripts": {},
+  "author": "",
+  "license": "MIT"
+}
